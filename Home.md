@@ -78,6 +78,7 @@ for(value in my_gen()) { ... }
 ```
 
 So this would be the basic syntax. Also:
+
 1. The `;` would be optional as it is in both languages
 2. Indentation will **not** be part of the syntax as in Python, as much as I like it in Python, and don't think it would work with the rest of the syntax.
 
