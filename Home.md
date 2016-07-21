@@ -94,17 +94,17 @@ my_class = {
 
 There is a lot going on up there:
 
-1. __init__ is the constructor, but it is also a normal attribute.
+1. `__init__` is the constructor, but it is also a normal attribute.
 2. note that `a = arg1` is declared inside init, all the variables of the init function namespace will
 be available for other functions of the same object under the name "private"
-3. Function getA can access the variable `a` as: private['a'] or private.a
+3. Function `getA` can access the variable `a` as: `private['a']` or `private.a`
 
 Now the instantiation:
 ```javascript
 instance = new my_class("private", "public");
 ```
-Here the __init__ function will be executed, but note that different from JS the key-work `new`
-is not used on functions, but in Objects. It will work even if the object has no __init__ function.
+Here the `__init__` function will be executed, but note that different from JS the key-work `new`
+is not used on functions, but in Objects. It will work even if the object has no `__init__` function.
 
 Lets check out this instance:
 ```javascript
