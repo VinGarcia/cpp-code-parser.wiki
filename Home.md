@@ -80,9 +80,9 @@ for(value in my_gen()) { ... }
 So this would be the basic syntax. Also:
 
 1. The `;` would be optional as it is in both languages
-2. Indentation will **not** be part of the syntax as in Python, as much as I like it in Python, I don't think it would work with the rest of the syntax here.
+2. Indentation will **not** be part of the syntax as in Python. As much as I like this in Python, I don't think it would work well here.
 
-About classes and/or prototype inheritance I thinking that they can coexists in a very simple way:
+About classes and/or prototype inheritance I'm thinking that they can coexists in a very simple way:
 
 ```javascript
 my_class = {
