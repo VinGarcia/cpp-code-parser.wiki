@@ -53,7 +53,7 @@ a, b = (1, 2)
 
 About generators there is more to discuss, I think it would be a good idea to allow
 user defined generators from the beginning as well:
-```
+```javascript
 // User defined generators in a way I think is elegant and explicit:
 generator my_gen() {
   while( cond ) {
