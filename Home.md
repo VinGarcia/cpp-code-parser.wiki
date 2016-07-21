@@ -61,9 +61,14 @@ user defined generators from the beginning as well:
 generator my_gen() {
   while( cond ) {
     if ( stuff ) {
+      // Yield an intermediary result:
       yield foo;
-    } else { return last_foo; }
+    } else {
+      // Stop generating
+      return;
+    }
   }
+  // If the loop gets here it is the same as "return;"
 }
 // Using `yield` for intermediary results, and `return` to end the loop like Python, but
 // using an explicit name `generator` to declare it.
