@@ -93,6 +93,7 @@ my_class = {
 ```
 
 There is a lot going on up there:
+
 1. __init__ is the constructor, but it is also a normal attribute.
 2. note that `a = arg1` is declared inside init, all the variables of the init function namespace will
 be available for other functions of the same object under the name "private"
