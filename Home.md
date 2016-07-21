@@ -31,23 +31,26 @@ function f_name(a, b, c) {
 obj = { func: f_name, my_list: [1,2,3] }
 obj.func()
 
-// Default stdout command is print instead of console.log:
+// Default stdout command is `print` instead of `console.log` or `alert`:
 print( obj.foo ) // "bar"
 
-// Loops as a mixture of Python and Javascript:
-for(c in ['a', 'b', 'c']) print( i ) // Would print the values of the list not index as in JS.
-// Also note that in the loop above the variable `c` would be declared in local scope
-different from JS.
-// While loops:
+// Loops are a mixture of Python and Javascript:
+for(c in ['a', 'b', 'c'])
+  print( c ) // a b c (not 1 2 3 as would be expected in JS)
+
+// Also note that in the loop above the variable `c` would be declared in local
+// scope, where in JS it would be declared in global scope.
+
+// While loops as usual:
 while( cond ) { ... }
 
 // Built-in support for generators from the start:
-for(idx, value in enumerate(range(10,1,-1))) {
+for(idx, value in enumerate(range(10,0,-1))) {
   print(value) // 0 1 2 3 4 5 6 7 8 9
   print(value) // 10 9 8 7 6 5 4 3 2 1
 }
 
-// Also note the python unpacking that was used on the loop above:
+// Also note the python Tuple unpacking that was used on the loop above:
 a, b = (1, 2)
 ```
 
