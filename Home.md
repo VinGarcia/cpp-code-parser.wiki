@@ -158,7 +158,7 @@ pretty_child = new pretty_child_class();
 
 This way its explicit what you are doing, and a lot more familiar to any Java background programmer. It also won't forbid someone from doing it the ugly way if they like it dirty =P.
 
-About the syntax of the `extend` key-work I am still in doubt. Look the options I thought of:
+About the syntax of the `extend` key-work I am still in doubt. These are the options I thought of:
 
 - `class child extend my_class { ... }`
 
