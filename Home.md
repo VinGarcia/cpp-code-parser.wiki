@@ -140,7 +140,7 @@ ugly_child_class.__init__ = function() {
 ugly_child = new ugly_child_class();
 ```
 
-The problem with the example above is that its ugly. The kind of ugliness that makes prototype inheritance a little boring to work with on Javascript.
+The problem with the example above is that its ugly and implicit. The kind of ugliness that makes prototype inheritance a little boring to work with on Javascript.
 
 So to avoid it we can make it in a prettier and more explicit way:
 
