@@ -178,7 +178,7 @@ Bad aspect: It kinds of run away from the Javascript-like syntax.
 
 - `child = extend my_class { ... }`
 
-Not too bad but,
+Not too bad but,  
 Problem: extend would be a reserved word, but `child =` is an expression, that would mean I would have to make my expression parser to keep searching for key-words, which would probably cause a small (but unnecessary) loss in performance and complicate the expression parser code for a not-all-that-good reason.
 
 ---------
