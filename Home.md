@@ -127,6 +127,8 @@ The main differences between this and the normal Javascript prototype inheritanc
 
 I like this model because I think it really covers everything you need in a class and also offer the flexibility of the prototype inheritance when needed.
 
+-------
+
 Now what if I want to extend a class? Since we are dealing with prototype inheritance we could make it like this:
 
 ```javascript
@@ -162,7 +164,7 @@ About the syntax of the `extend` key-work I am still in doubt. These are the opt
 
 - `class child extend my_class { ... }`
 
-Problem: people would expect the class key-word to be used on the Base class as well.
+Problem: people would expect the `class` key-word to be used on the Base class as well.
 
 - `child = extend ( super_class ) { ... }`
 
@@ -171,7 +173,8 @@ Problem: Its kind of ugly, its neither Pythonic nor Javascript like =/.
 - `extend child from super_class { ... }`
 
 Good aspect: Its totally Pythonic and I like pythonic things.
-Bad aspect: It kind of run away from the Javascript-like syntax.
+
+Bad aspect: It kinds of run away from the Javascript-like syntax.
 
 ---------
 
