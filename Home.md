@@ -156,7 +156,7 @@ extend pretty_child_class from my_class {
 pretty_child = new pretty_child_class();
 ```
 
-This way its explicit what you are doing, and a lot more familiar to any java class user. It also won't forbid someone from doing it the ugly way if they prefer like that.
+This way its explicit what you are doing, and a lot more familiar to any Java background programmer. It also won't forbid someone from doing it the ugly way if they like it dirty =P.
 
 About the syntax of the `extend` key-work I am still in doubt. Look the options I thought of:
 
