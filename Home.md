@@ -104,27 +104,27 @@ Now the instantiation:
 instance = new my_class("private", "public");
 ```
 Here the `__init__` function will be executed, but note that different from JS the key-work `new`
-is not used on functions, but in Objects. It will work even if the object has no `__init__` function.
+is **not** used on *functions*, but in **Objects**. It will work even if the object has no `__init__` function.
 
 Lets check out this instance:
 ```javascript
-print(instance)
-{ "b" : "public" }
+print(instance) // {"b": "public"}
+
 // print object inherited from the prototype object:
 print( instance.attr1 ) // "My first class"
 
 // call a method inherited from the prototype object:
-print( getA() ) // would print "private"
+print( instance.getA() ) // would print "private"
 ```
-Note that in the above call the getA was defined on the prototype of the class, but it received a reference to the "private" object that contains the variable `a` when it was called.
+Note that in the above call the `getA` was defined on the prototype of the class, but it received a reference to the "private" object that contains the variable `a` when it was called.
+
+Note that this `private` object is linked to the instance, and is created the moment `__init__` is executed.
 
 The main differences between this and the normal Javascript prototype inheritance are:
 1. The role of the __init__ function is very clear
 2. There is a private scope that the other functions of the prototype can have access (much like the access they have to `this`)
-3. All functions would have access to a super function, that would any function that was overwritten by them.
+3. All functions would have access to a super function i.e. the function they are overwritting.
 
-I like this model because I think it really covers everything you need in a class and also offer the flexibility of the prototype inheritance when needed, what do you think?
-
-Also sorry for writting it all, but I needed to, I've had all these ideas and no one to talk =/.
+I like this model because I think it really covers everything you need in a class and also offer the flexibility of the prototype inheritance when needed.
 
 Thank you for reading, if you have any suggestion, or advice I'll be happy =]. Also if you want you can show it to someone that might have interest in contributing.
