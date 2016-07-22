@@ -26,6 +26,8 @@ So, the reason I am explaining all that, is because I would be glad to get any s
 
 ## What is it? How does it look like?
 
+### Basic syntax
+
 I'll show a sample of what I am planning on:
 
 ```javascript
@@ -51,7 +53,14 @@ for(c in ['a', 'b', 'c'])
 
 // While loops as usual:
 while( cond ) { ... }
+```
 
+### Built-in support for generators:
+
+I would also like to have built-in support for generators from the start,
+so statements like this would be possible:
+
+```javascript
 // Built-in support for generators from the start:
 for(idx, value in enumerate(range(10,0,-1))) {
   print(value) // 0 1 2 3 4 5 6 7 8 9
@@ -64,6 +73,7 @@ a, b = (1, 2)
 
 About generators there is more to discuss, I think it would be a good idea to allow
 user defined generators from the beginning as well:
+
 ```javascript
 // User defined generators in a way I think is elegant and explicit:
 generator my_gen() {
@@ -90,6 +100,8 @@ So this would be the basic syntax. Also:
 1. The `;` would be optional as it is in both languages
 2. Indentation will **not** be part of the syntax as in Python. As much as I like this in Python, I don't think it would work well here.
 
+## Should we use classes or prototypical inheritance?
+
 About classes and/or prototype inheritance I'm thinking that they can coexists in a very simple way:
 
 ```javascript
@@ -108,13 +120,16 @@ be available for other functions of the same object under the name "private"
 3. Function `getA` can access the variable `a` as: `private['a']` or `private.a`
 
 Now the instantiation:
+
 ```javascript
 instance = new my_class("private", "public");
 ```
+
 Here the `__init__` function will be executed, but note that different from JS the key-work `new`
 is **not** used on *functions*, but in **Objects**. It will work even if the object has no `__init__` function.
 
 Lets check out this instance:
+
 ```javascript
 print(instance) // {"b": "public"}
 
@@ -124,6 +139,7 @@ print( instance.attr1 ) // "My first class"
 // call a method inherited from the prototype object:
 print( instance.getA() ) // would print "private"
 ```
+
 Note that in the above call the `getA` was defined on the prototype of the class, but it received a reference to the "private" object that contains the variable `a` when it was called.
 
 Note that this `private` object is linked to the instance, and is created the moment `__init__` is executed.
