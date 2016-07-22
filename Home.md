@@ -6,17 +6,21 @@ This project will probably be renamed to:
 
 And of course the logo will be of a spy. I'll look on the web for some options =].
 
-Follow the first text I wrote to @bamos about how the language should look like:
+The text below is about how the language should look like and it was first wrote for @bamos that is my co-author on the expression parser that is the core for this language.
+
+## Reasoning
 
 I am working on natural language processing. I have built an interesting tool for breaking a given text into variables so you can extract meaning from it.
 
 Simple speaking this tool is an extended regular expression tool with recursion and some other stuff that I believe will offer us a programmable tool that is adequate for dealing with the complexity of human language.
 
-The problem is: Alone it is just a language with an ugly syntax and bad support to do anything.
+The problem is: Alone it is just a language with an ugly syntax and a lack of support to do anything.
 
 So I needed to create a way to give it better support, that's why I started working on this project. But since this project is growing bigger and better than I expected (I'm really enjoying working on this code) I'm planning on making it a full featured programming language, and inserting my tool (its name is Talkin) as a built-in feature of the language.
 
-So, I'm explaining all that because I would be glad to get any suggestions or ideas you come up with =]. 
+So, I'm explaining all that because I would be glad to get any suggestions or ideas you come up with =].
+
+## What is it? How does it look like?
 
 I'll show a sample of what I am planning on:
 
