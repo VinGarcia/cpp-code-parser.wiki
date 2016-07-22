@@ -176,6 +176,11 @@ Good aspect: Its totally Pythonic and I like pythonic things.
 
 Bad aspect: It kinds of run away from the Javascript-like syntax.
 
+- `child = extend my_class { ... }`
+
+Not too bad but,
+Problem: extend would be a reserved word, but `child =` is an expression, that would mean I would have to make my expression parser to keep searching for key-words, which would probably cause a small (but unnecessary) loss in performance and complicate the expression parser code for a not-all-that-good reason.
+
 ---------
 
 Thank you for reading, if you have any suggestion, or advice I'll be happy =]. Also if you want you can show it to someone that might have interest in contributing.
