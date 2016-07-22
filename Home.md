@@ -121,7 +121,7 @@ Note that in the above call the `getA` was defined on the prototype of the class
 Note that this `private` object is linked to the instance, and is created the moment `__init__` is executed.
 
 The main differences between this and the normal Javascript prototype inheritance are:
-1. The role of the __init__ function is very clear
+1. The role of the `__init__` function is very clear
 2. There is a private scope that the other functions of the prototype can have access (much like the access they have to `this`)
 3. All functions would have access to a super function i.e. the function they are overwritting.
 
