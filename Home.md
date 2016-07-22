@@ -18,9 +18,11 @@ Simple speaking this tool is an extended regular expression tool with recursion 
 
 - Alone it is just a language with an ugly syntax and a lack of support to do anything.
 
-So I needed to create a way to give it better support, that's why I started working on this project. But since this project is growing bigger and better than I expected (I'm really enjoying working on this code) I'm planning on making it a full featured programming language, and inserting my tool (its name is `Talkin`) as a built-in feature of the language.
+So I needed to create a way to give it better support, that's why I started working on this project.
 
-So, I'm explaining all that because I would be glad to get any suggestions or ideas you come up with =].
+But since this project is growing bigger and better than I expected (I'm really enjoying working on this code) I'm planning on making it a full featured programming language, and inserting my tool (its name is `Talkin`) as a built-in feature of the language.
+
+So, the reason I am explaining all that, is because I would be glad to get any suggestions or ideas you come up with =].
 
 ## What is it? How does it look like?
 
