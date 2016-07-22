@@ -127,4 +127,52 @@ The main differences between this and the normal Javascript prototype inheritanc
 
 I like this model because I think it really covers everything you need in a class and also offer the flexibility of the prototype inheritance when needed.
 
+Now what if I want to extend a class? Since we are dealing with prototype inheritance we could make it like this:
+
+```javascript
+ugly_child_class = new my_class(1,2);
+ugly_child_class.__init__ = function() {
+  super(2,3) // (or maybe not call it if you don't want)
+  // ... do stuff ...
+}
+
+// And then instantiate it
+ugly_child = new ugly_child_class();
+```
+
+The problem with the example above is that its ugly. The kind of uglyness that makes prototype inheritance a little boring to work with on Javascript.
+
+So to avoid it we can make it in a prettier and more explicit way:
+
+```javascript
+// The syntax below is not final, I accept suggestions
+extend pretty_child_class from my_class {
+  __init__ : function() {
+    super(1,2)
+    // ... do stuff ...
+  }
+}
+
+pretty_child = new pretty_child_class();
+```
+
+This way its explicit what you are doing, and a lot more familiar to any java class user. It also won't forbid someone from doing it the ugly way if they prefer like that.
+
+About the syntax of the `extend` key-work I am still in doubt. Look the options I thought of:
+
+- `class child extend my_class { ... }`
+
+Problem: people would expect the class key-word to be used on the Base class as well.
+
+- `child = extend ( super_class ) { ... }`
+
+Problem: Its kind of ugly, its neither Pythonic nor Javascript like =/.
+
+- `extend child from super_class { ... }`
+
+Good aspect: Its totally Pythonic and I like pythonic things.
+Bad aspect: It kind of run away from the Javascript-like syntax.
+
+---------
+
 Thank you for reading, if you have any suggestion, or advice I'll be happy =]. Also if you want you can show it to someone that might have interest in contributing.
